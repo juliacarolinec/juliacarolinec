@@ -15,7 +15,7 @@ I'm a Computer Science student at FUMEC focused on **back-end development**
 ## Technologies
 
 - **Back end:** Java, Spring Boot, Spring Data JPA, Maven
-- **Database and tools:** PostgreSQL, MSSQUL, Docker, Git, GitHub, Postman
+- **Database and tools:** PostgreSQL, MSSQL, Docker, Git, GitHub, Postman
 - **Front end:** Angular, TypeScript, JavaScipt
 
 ## Projects
